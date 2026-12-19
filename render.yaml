@@ -1,0 +1,7 @@
+﻿services:
+  - type: web
+    name: bara-remote-relay
+    runtime: python
+    buildCommand: pip install -r requirements-server.txt
+    startCommand: python server.py
+    plan: free
